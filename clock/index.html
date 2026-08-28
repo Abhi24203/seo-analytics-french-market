@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Global Time Zones</h1>
+        <div class="clocks-grid">
+            <div class="clock-card">
+                <div class="timezone-name">New York (EST)</div>
+                <div class="digital-clock" id="nyc-clock">00:00:00</div>
+                <div class="timezone-offset" id="nyc-offset">UTC-5</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">London (GMT)</div>
+                <div class="digital-clock" id="london-clock">00:00:00</div>
+                <div class="timezone-offset" id="london-offset">UTC+0</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Paris (CET)</div>
+                <div class="digital-clock" id="paris-clock">00:00:00</div>
+                <div class="timezone-offset" id="paris-offset">UTC+1</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Dubai (GST)</div>
+                <div class="digital-clock" id="dubai-clock">00:00:00</div>
+                <div class="timezone-offset" id="dubai-offset">UTC+4</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Tokyo (JST)</div>
+                <div class="digital-clock" id="tokyo-clock">00:00:00</div>
+                <div class="timezone-offset" id="tokyo-offset">UTC+9</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Sydney (AEDT)</div>
+                <div class="digital-clock" id="sydney-clock">00:00:00</div>
+                <div class="timezone-offset" id="sydney-offset">UTC+11</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Los Angeles (PST)</div>
+                <div class="digital-clock" id="la-clock">00:00:00</div>
+                <div class="timezone-offset" id="la-offset">UTC-8</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Singapore (SGT)</div>
+                <div class="digital-clock" id="singapore-clock">00:00:00</div>
+                <div class="timezone-offset" id="singapore-offset">UTC+8</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Mumbai (IST)</div>
+                <div class="digital-clock" id="mumbai-clock">00:00:00</div>
+                <div class="timezone-offset" id="mumbai-offset">UTC+5:30</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">São Paulo (BRT)</div>
+                <div class="digital-clock" id="sao-paulo-clock">00:00:00</div>
+                <div class="timezone-offset" id="sao-paulo-offset">UTC-3</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Toronto (EST)</div>
+                <div class="digital-clock" id="toronto-clock">00:00:00</div>
+                <div class="timezone-offset" id="toronto-offset">UTC-5</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Bangkok (ICT)</div>
+                <div class="digital-clock" id="bangkok-clock">00:00:00</div>
+                <div class="timezone-offset" id="bangkok-offset">UTC+7</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="add-timezone-btn" class="btn">+ Add Custom Time Zone</button>
+            <button id="fullscreen-btn" class="btn btn-secondary">Fullscreen</button>
+        </div>
+
+        <div id="custom-timezone-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Add Custom Time Zone</h2>
+                <div class="form-group">
+                    <label for="timezone-name">City/Zone Name:</label>
+                    <input type="text" id="timezone-name" placeholder="e.g., Hong Kong">
+                </div>
+                <div class="form-group">
+                    <label for="timezone-offset">UTC Offset (e.g., +5:30 or -8):</label>
+                    <input type="text" id="timezone-offset" placeholder="+5:30">
+                </div>
+                <div class="modal-buttons">
+                    <button id="add-btn" class="btn">Add</button>
+                    <button id="cancel-btn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
